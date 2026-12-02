@@ -46,6 +46,11 @@ Candidate D — loses on universality:
 Verdict: A wins. It is the only candidate that is universal (2), has a
 surprise twist (3), and carries a concrete, repeatable image (5), while
 staying a single plain sentence (1, 4).
+
+Output contract: this program writes exactly the LINE constant, with no
+trailing newline, to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
+The entry is UTF-8, one single line, 73 characters, 13 words — inside the
+gate of 1–180 characters and at most 25 words.
 """
 
 import os
